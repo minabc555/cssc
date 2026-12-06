@@ -50,6 +50,9 @@ a{text-decoration:none;color:inherit}
 .tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 .tool-card{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px 14px;transition:.2s;box-shadow:var(--shadow);min-width:0}
 .tool-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(30,41,59,.1);border-color:#c7d2fe}
+.local-card{border-color:#c7d2fe;background:linear-gradient(180deg,#fff,#fafaff)}
+.local-tag{display:inline-block;font-size:10px;color:#fff;background:var(--primary);border-radius:5px;padding:1px 5px;margin-left:6px;vertical-align:middle;font-weight:600}
+.local-badge{background:#eef2ff;color:var(--primary);margin-left:4px}
 .tool-logo{width:38px;height:38px;border-radius:10px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:13px}
 .tool-info{min-width:0}
 .tool-name{font-size:14px;font-weight:600;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

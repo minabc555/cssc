@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>在线工具 - 五七查</title>
+<meta name="description" content="五七查在线工具，打开即用，无需注册。">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">57</span>
+      <span class="brand-text"><b>五七查</b><small>在线工具大全</small></span>
+    </a>
+    <div class="tool-topbar">
+      <a class="back-link" href="index.html">← 返回工具首页</a>
+      <input type="text" id="toolSearch" class="tool-search" placeholder="搜索工具…" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<div class="tool-layout wrap">
+  <aside class="tool-sidebar" id="toolSidebar"></aside>
+  <main class="tool-workspace">
+    <div class="tool-heading">
+      <div class="tool-heading-icon" id="toolIcon"></div>
+      <div>
+        <h1 id="toolTitle">工具</h1>
+        <p id="toolDesc"></p>
+      </div>
+    </div>
+    <div id="toolBody" class="tool-body"></div>
+  </main>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/tools.js"></script>
+</body>
+</html>

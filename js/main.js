@@ -17,6 +17,10 @@
   }
   function escapeHtml(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 
+  // 编程开发类工具在本站运行，其余跳官方站
+  function isLocal(t){ return t.url && /^(htmlcssjs|suijishu|stringarray|password|unix|jshtml|css|wenbenquchong|wenbendaoxu|base64|wenbenduibi|wangzhansuoluetu|wenbenshaixuan|md5jiami|addrow|chongfuhang|wenbendaluan|jsonformat|unicode|ico)\.57cha\.com/.test(t.url); }
+  function localHref(t){ var m=t.url.match(/https:\/\/([^.]+)\./); return 'tools.html#'+(m?m[1]:''); }
+
   function render(list){
     content.innerHTML = '';
     list.forEach(function(cat){
@@ -24,15 +28,21 @@
       var sec = document.createElement('section');
       sec.className = 'cat-section';
       sec.id = 'cat-' + cat.name;
+      var localCount = cat.tools.filter(isLocal).length;
+      var badge = localCount ? '<span class="count local-badge">'+localCount+' 个可直接使用</span>' : '';
       var html = '<div class="cat-title">' +
         '<span class="cat-icon" style="background:'+cat.color+'">'+escapeHtml(cat.icon)+'</span>' +
         '<h2>'+escapeHtml(cat.name)+'</h2>' +
-        '<span class="count">'+cat.tools.length+' 个</span></div>' +
+        '<span class="count">'+cat.tools.length+' 个</span>'+badge+'</div>' +
         '<div class="tool-grid">';
       cat.tools.forEach(function(t){
-        html += '<a class="tool-card" href="'+escapeHtml(t.url)+'" target="_blank" rel="noopener noreferrer">' +
+        var local = isLocal(t);
+        var href = local ? localHref(t) : escapeHtml(t.url);
+        var target = local ? '' : ' target="_blank" rel="noopener noreferrer"';
+        var tag = local ? '<span class="local-tag">站内</span>' : '';
+        html += '<a class="tool-card'+(local?' local-card':'')+'" href="'+href+'"'+target+'>' +
           '<span class="tool-logo" style="background:'+cat.color+'">'+escapeHtml(logoText(t.name))+'</span>' +
-          '<span class="tool-info"><span class="tool-name">'+escapeHtml(t.name)+'</span>' +
+          '<span class="tool-info"><span class="tool-name">'+escapeHtml(t.name)+tag+'</span>' +
           '<span class="tool-desc">'+escapeHtml(t.desc)+'</span></span></a>';
       });
       html += '</div>';
