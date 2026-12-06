@@ -3,72 +3,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>我去查 · 在线工具大全</title>
-<meta name="description" content="我去查，免费提供生活查询、学习文化、站长工具、实用计算等在线工具，打开就能用。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔍</text></svg>">
+<title>在线工具,免费查询工具大全,实用工具 - 五七查</title>
+<meta name="description" content="五七查 - 免费在线工具导航，涵盖编程开发、实用工具、在线计算、教育学习等 121 款实用工具。">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="logo" href="#top"><span class="logo-mark">查</span><span>我去查</span></a>
-    <nav class="nav">
-      <a href="#tools">全部工具</a>
-      <a href="#tools">生活查询</a>
-      <a href="#tools">站长工具</a>
-      <a href="#about">关于本站</a>
-    </nav>
-    <a class="top-btn" href="#tools">开始使用</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">57</span>
+      <span class="brand-text"><b>五七查</b><small>在线工具大全</small></span>
+    </a>
+    <div class="search-box">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="search" placeholder="搜索 121 个在线工具，如：时间戳、bmi、JSON…" autocomplete="off">
+      <span class="search-hint" id="searchCount">共 121 个工具</span>
+    </div>
   </div>
 </header>
 
-<section class="hero" id="top">
-  <div class="hero-inner">
-    <div class="badge">免费 · 免注册 · 打开即用</div>
-    <h1>一个网站，<span>查遍你需要的</span></h1>
-    <p class="subtitle">生活查询、学习文化、站长工具、实用计算……常用工具都在这里</p>
-    <div class="search-wrap">
-      <span class="search-icon">⌕</span>
-      <input id="search" type="search" placeholder="搜索工具名称，例如：快递、汇率、万年历、IP……" autocomplete="off">
-      <span class="search-hint">实时筛选</span>
+<div class="hero-band" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <h1>五七查 · 免费在线工具箱</h1>
+      <p>编程开发、生活计算、民俗查询——121 款工具，打开即用，无需注册</p>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b id="stat-tools">0</b><span>个在线工具</span></div>
-      <div class="stat"><b>7</b><span>大分类</span></div>
-      <div class="stat"><b>0</b><span>元费用</span></div>
+      <div><b id="statTools">121</b><span>在线工具</span></div>
+      <div><b>8</b><span>分类频道</span></div>
+      <div><b>100%</b><span>免费使用</span></div>
     </div>
   </div>
-</section>
+</div>
 
-<main class="main" id="tools">
-  <div class="section-head">
-    <div>
-      <h2>工具分类</h2>
-      <p class="section-desc">点选分类快速筛选，或直接搜索</p>
-    </div>
-    <div class="result-count" id="result-count">共 0 个工具</div>
-  </div>
+<nav class="cat-nav" id="catNav">
+  <div class="wrap cat-nav-inner"></div>
+</nav>
 
-  <div class="tabs" id="tabs"></div>
+<main class="wrap main-content" id="content"></main>
 
-  <div class="grid" id="grid"></div>
+<div class="empty-state" id="emptyState" hidden>
+  <div class="empty-icon">⌕</div>
+  <p>没找到相关工具，换个关键词试试</p>
+</div>
 
-  <div class="empty" id="empty" hidden>
-    <div class="empty-icon">🔎</div>
-    <p>没有找到相关工具</p>
-    <span>换个关键词试试，或点「全部工具」</span>
-  </div>
-</main>
-
-<footer class="footer" id="about">
-  <div class="footer-inner">
-    <div class="footer-brand"><span class="logo-mark">查</span> 我去查</div>
-    <p>本页为在线工具导航演示站点，工具链接指向原站，可自行替换为你的工具地址。</p>
-    <p class="copyright">© 2026 我去查 · 免费在线工具集合</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand"><span class="brand-mark small">57</span> 五七查 · 在线工具大全</div>
+    <p>本站为演示导航页，工具链接跳转至对应官方站点。整理自 57cha.com 公开分类。</p>
   </div>
 </footer>
 
+<script src="js/data.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
